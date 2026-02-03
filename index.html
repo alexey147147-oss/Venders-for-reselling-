@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxy Vendor Sale</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Orbitron', Arial, sans-serif;
+      background: radial-gradient(circle at top left, #0f0c29, #302b63, #24243e);
+      color: white;
+      text-align: center;
+      padding: 50px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      animation: bgPulse 20s infinite alternate;
+    }
+
+    @keyframes bgPulse {
+      0% { background-position: 0 0; }
+      100% { background-position: 100% 100%; }
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 40px;
+      text-shadow: 0 0 10px #00ffe0;
+    }
+
+    .vendor-box {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      margin: 20px auto;
+      max-width: 400px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #ff4b2b;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #ff416c;
+    }
+
+    .link-section {
+      margin-top: 30px;
+      display: none;
+      animation: fadeIn 1s forwards;
+    }
+
+    .link-section a {
+      color: #00ffcc;
+      font-size: 18px;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🌌 Galaxy Vendor Sale</h1>
+
+  <div class="vendor-box">
+    <h2>Exclusive Vendor Access</h2>
+    <p>Unlock premium reselling vendors for only <strong>$10</strong></p>
+    <button onclick="showLink()">Get Vendor Link</button>
+
+    <div class="link-section" id="vendorLink">
+      <p>Your vendor link:</p>
+      <a href="https://discord.gg/EAaR84RBr" target="_blank">
+        https://discord.gg/EAaR84RBr
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function showLink() {
+      document.getElementById("vendorLink").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
